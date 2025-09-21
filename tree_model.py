@@ -10,7 +10,7 @@ import joblib
 
 df = pd.read_csv('TreeDataSet.csv')
 
-X_numeric = df[['sunlight_hours','rainfall_mm','altitude_m']].values
+X_numeric = df[['sunlight_hours','rainfall_mm','elevation_m']].values
 scaler = StandardScaler()
 X_numeric_scaled = scaler.fit_transform(X_numeric)
 soil_encoder = OneHotEncoder(sparse_output=False)

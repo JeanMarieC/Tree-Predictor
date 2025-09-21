@@ -13,7 +13,7 @@ class TreePredictionApp:
     def __init__(self):
         
         self.root = ctk.CTk()
-        self.root.title("🌲 Tree Species Prediction - Forest Edition 🌲")
+        self.root.title("🌲 ReforestAI 🌲")
         self.root.geometry("600x500")
         self.create_forest_background()
         self.load_model_and_encoders()
@@ -27,7 +27,7 @@ class TreePredictionApp:
             self.label_encoder = joblib.load('label_encoder.pkl')
             print("Model and encoders loaded successfully!")
         except FileNotFoundError as e:
-            messagebox.showerror("Error", f"Model files not found. Please run train_model.py first.\nError: {e}")
+            messagebox.showerror("Error", f"Model files not found. Please run tree_model.py first.\nError: {e}")
             self.root.destroy()
 
     def create_forest_background(self):
@@ -65,7 +65,7 @@ class TreePredictionApp:
     def create_widgets(self):
         title_label = ctk.CTkLabel(
             self.root,
-            text="🌲 Tree Species Prediction 🌲",
+            text="🌲 ReforestAI 🌲",
             font=ctk.CTkFont(size=24, weight="bold"),
             text_color="#90EE90"  
         )
